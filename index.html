@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B63CE" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="บิลแคร์ PWA" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>บิลแคร์ · การประปาส่วนภูมิภาคสาขาขาณุวรลักษบุรี</title>
+    <meta
+      name="description"
+      content="Interactive Dashboard แผนที่ GIS กราฟวิเคราะห์ และระบบจัดการข้อมูลจุดใช้น้ำสูงผิดปกติ การประปาส่วนภูมิภาคสาขาขาณุวรลักษบุรี"
+    />
+    <meta property="og:title" content="บิลแคร์ · การประปาส่วนภูมิภาคสาขาขาณุวรลักษบุรี" />
+    <meta
+      property="og:description"
+      content="Interactive Dashboard แผนที่ GIS กราฟวิเคราะห์ และระบบจัดการข้อมูลจุดใช้น้ำสูงผิดปกติ การประปาส่วนภูมิภาคสาขาขาณุวรลักษบุรี"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      window.__pwaDeferredPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__pwaDeferredPrompt = e;
+        window.dispatchEvent(new Event('pwa-prompt-ready'));
+      });
+      window.addEventListener('appinstalled', function () {
+        window.__pwaDeferredPrompt = null;
+        window.dispatchEvent(new Event('pwa-app-installed'));
+      });
+    </script>
+  </head>
+  <body class="bg-[#F4F8FC] text-slate-900 dark:bg-[#061121] dark:text-slate-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

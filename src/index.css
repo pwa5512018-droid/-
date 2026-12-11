@@ -1,0 +1,182 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans Thai", system-ui, sans-serif;
+    --font-mono: "JetBrains Mono", "Noto Sans Thai", monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom Leaflet popup styling for Day & Night themes + Mobile Safe Proportions */
+.leaflet-popup-content-wrapper {
+  border-radius: 0.75rem;
+  padding: 0;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(7, 26, 51, 0.24);
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  width: auto !important;
+  min-width: 232px;
+  max-width: min(312px, calc(100vw - 44px));
+  max-height: min(265px, 46vh);
+  overflow-y: auto;
+}
+
+@media (min-width: 640px) {
+  .leaflet-popup-content {
+    min-width: 270px;
+    max-width: 330px;
+    max-height: none;
+  }
+}
+
+.dark .leaflet-popup-content-wrapper,
+.dark .leaflet-popup-tip {
+  background-color: #0d1e36;
+  color: #f1f5f9;
+  border: 1px solid #1e3a5f;
+}
+
+.dark .leaflet-control-zoom a {
+  background-color: #0d1e36;
+  color: #e2e8f0;
+  border-color: #1e3a5f;
+}
+
+.dark .leaflet-control-zoom a:hover {
+  background-color: #163056;
+  color: #ffffff;
+}
+
+.dark .leaflet-control-attribution {
+  background-color: rgba(6, 17, 33, 0.8);
+  color: #94a3b8;
+}
+
+.dark .leaflet-control-attribution a {
+  color: #38bdf8;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(14, 165, 233, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 165, 233, 0.6);
+}
+
+/* Print-only helper (hidden on screen, rendered in PDF/print) */
+.print-only {
+  display: none;
+}
+
+/* Professional A4 Print / PDF export rules */
+@page {
+  size: A4 portrait;
+  margin: 10mm 12mm;
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  body,
+  html {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11px !important;
+  }
+
+  .dark main,
+  .dark section,
+  .dark #section-charts > div > div,
+  .dark #section-tables,
+  .dark h1,
+  .dark h2,
+  .dark h3,
+  .dark p,
+  .dark td,
+  .dark th {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  .dark thead tr,
+  thead tr,
+  .dark thead tr th,
+  thead tr th {
+    background-color: #0B63CE !important;
+    color: #ffffff !important;
+  }
+
+  main {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  #section-charts,
+  #section-tables {
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 10px !important;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .break-inside-avoid {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "siteTitle": "ระบบติดตามจุดใช้น้ำสูงผิดปกติ",
+  "siteSubtitle": "การประปาส่วนภูมิภาคสาขาขาณุวรลักษบุรี",
+  "splashTitle": "ศูนย์ติดตามและวิเคราะห์จุดใช้น้ำสูงผิดปกติ",
+  "splashDescription": "Interactive GIS Dashboard เชื่อมโยงข้อมูลจาก AppSheet และ Google Sheets แบบเรียลไทม์ พร้อมแผนที่พิกัดมาตรวัดน้ำ รายงานวิเคราะห์รายเดือน และระบบจัดการสำหรับเจ้าหน้าที่",
+  "splashImageUrl": "/assets/aistudio/__________________________83007f1f.png",
+  "emblemImageUrl": "/src/assets/images/pwa_water_emblem_1796969713547.jpg",
+  "primaryColor": "#0F52BA",
+  "accentColor": "#0EA5E9",
+  "defaultTheme": "light",
+  "showChartsSection": true,
+  "showTablesSection": true,
+  "sheetId": "",
+  "sheetTabName": "Sheet1",
+  "publishedCsvUrl": "",
+  "appsScriptUrl": "",
+  "autoSyncSeconds": 30,
+  "lastSyncAt": null
+}

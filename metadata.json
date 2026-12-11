@@ -1,0 +1,6 @@
+{
+  "name": "ระบบติดตามจุดใช้น้ำสูงผิดปกติ | PWA Water Monitor",
+  "description": "Interactive Dashboard แผนที่ GIS กราฟวิเคราะห์ และระบบจัดการข้อมูลจุดใช้น้ำสูงผิดปกติ เชื่อมต่อ Google Sheets และ AppSheet แบบเรียลไทม์",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
